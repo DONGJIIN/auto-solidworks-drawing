@@ -1,5 +1,9 @@
 # Auto SolidWorks Drawing
 
+简体中文 | [English](README.en.md)
+
+A Codex skill for SolidWorks engineering drawings: aligned views, sorted dimensions, and verified DWG/DXF/PDF delivery.
+
 面向 Codex 的机械工程图 Skill：把 SolidWorks 出图中反复需要确认的模板、视图、标注、尺寸排序与交付检查整理成可复用流程，并提供可运行的 Python 工具。
 
 适合方管框架、孔槽板件和钣金零件的工程图创建、模型更新后重出图，以及 DWG、DXF、PDF 制造交付。默认中文说明，优先沿用使用者指定的图框。
@@ -33,6 +37,26 @@
 - 复用前请核对父技能版本、安装路径和能力清单；本仓库不内置它的代码或 SolidWorks 软件。
 
 开发时验证过的 Python 包：ezdxf 1.4.5、matplotlib 3.10.9、pywin32 312。
+
+## 快速安装（Skills CLI）
+
+电脑安装 Node.js、npm 和 Git 后运行：
+
+```bash
+npx skills add DONGJIIN/auto-solidworks-drawing
+```
+
+指定 Codex、在当前项目内安装并跳过交互：
+
+```bash
+npx skills add DONGJIIN/auto-solidworks-drawing --agent codex --yes --copy
+```
+
+已在独立测试目录实测：CLI 识别到 1 个 Skill，并成功复制到项目内 `.agents/skills/auto-solidworks-drawing`，未覆盖现有全局技能。基础命令会进入安装选择流程。
+
+CLI 仅安装 Skill 文件；Python 依赖、SolidWorks 和父技能仍需按下文配置。
+
+[skills.sh 展示入口](https://skills.sh/DONGJIIN/auto-solidworks-drawing/auto-solidworks-drawing) · [官方安装与收录说明](https://skills.sh/docs/faq)。目录展示及统计可能异步更新，不承诺即时收录或排名。
 
 ## 安装到 Codex
 

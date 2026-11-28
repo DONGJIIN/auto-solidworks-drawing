@@ -1,0 +1,8 @@
+interface:
+
+  display_name: "自动机械工程图"
+
+  short_description: "按模板生成机械工程图，自动排序尺寸、对齐视图并复核交付文件"
+
+  default_prompt: "使用 $auto-solidworks-drawing 按已确认模板更新工程图，尺寸直接标注并从小到大排列，输出最终 DWG、DXF、PDF。"
+

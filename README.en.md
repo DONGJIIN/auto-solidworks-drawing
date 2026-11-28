@@ -99,3 +99,9 @@ python scripts/test_drawing_toolkit.py
 [View on skills.sh](https://skills.sh/DONGJIIN/auto-solidworks-drawing/auto-solidworks-drawing). Directory visibility and installation metrics are maintained by skills.sh and may update asynchronously. A successful CLI installation does not by itself prove a ranking or featured placement.
 
 The CLI's discovery and telemetry behavior is documented by [skills.sh](https://skills.sh/docs/faq). This project does not guarantee automatic listing or a particular ranking.
+
+## Adjacent-view projections and tolerance review
+
+The drawing rules now cover bore-wall projections between tube faces, hole and slot projections in sheet-thickness views, symmetric dimensioning, per-dimension tolerance scope, and verification of model-space delivery. See the [projection and tolerance review guide (Chinese)](references/view-projection-review.md) and [SolidWorks runtime notes (Chinese)](references/solidworks-runtime.md).
+
+These are assistant execution and review rules. Projections must still be derived from current model geometry, with native views used for complex occlusion. The bundled scripts do not add automatic hidden-line recognition for arbitrary 3D models. The executor must configure model-space export explicitly; setting `$TILEMODE` in the source DXF alone is insufficient.
